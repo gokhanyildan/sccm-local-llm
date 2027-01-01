@@ -45,6 +45,8 @@ Open a new PowerShell window after you install .NET. Leave the window of `03-sta
 
 - The SQL Server license that comes with SCCM [covers only SCCM databases](https://learn.microsoft.com/en-us/intune/configmgr/core/understand/product-and-licensing-faq). `02-setup-view.ps1` creates a small extra database, so check your license or use `-AiDatabase`.
 - Do not run it while an SCCM update is being installed.
+- The scripts treat the names `SCCM_AI` and `sccm_ai_reader` as their own. Check first that you don't already use them for something else.
+- The scripts accept any SQL Server certificate (`TrustServerCertificate`), which is fine only in a lab.
 - I tested the setup in a small lab with 7 devices, not in production.
 - After that test I added `-AiDatabase` and `-Login` to `02-setup-view.ps1`. I ran this version and `02-rollback.ps1` in the lab too, but without these two options. The options themselves have only run against a simulated SQL Server so far.
 

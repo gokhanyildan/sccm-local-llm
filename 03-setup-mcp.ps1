@@ -92,7 +92,7 @@ try {
         Manufacturer          = Get-Text 'Hardware vendor' $v.Manufacturer
         Model                 = Get-Text 'Hardware model name' $v.Model
         OSName                = Get-Text 'Full operating system name' $v.OSName
-        OSBuild               = (Get-Text 'Windows build number stored as text' $v.OSBuild) + '. 19045 is Windows 10 22H2, 22631 is Windows 11 23H2, 26100 is Windows 11 24H2, 20348 is Windows Server 2022'
+        OSBuild               = (Get-Text 'Windows build number stored as text' $v.OSBuild) + '. 19045 is Windows 10 22H2, 22631 is Windows 11 23H2, 26100 is Windows 11 24H2 and Windows Server 2025, 20348 is Windows Server 2022'
         MemoryGB              = 'Installed memory in GB, all DIMMs added together. Null means no hardware inventory'
         DiskCSizeGB           = 'Size of drive C in GB'
         DiskCFreeGB           = 'Free space on drive C in GB'
