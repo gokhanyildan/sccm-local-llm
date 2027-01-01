@@ -6,8 +6,6 @@ These scripts let a local LLM answer questions about your SCCM (ConfigMgr) devic
 - Microsoft's [SQL MCP Server](https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/overview) in front of the view, with three read only tools
 - A chat tool that supports MCP. I tested with LM Studio
 
-The full walkthrough with screenshots: [How to Connect a Local LLM to SCCM, Step by Step](https://www.gokhanyildan.com/connect-local-llm-to-sccm/)
-
 ## How to use
 
 Click **Code > Download ZIP** and extract it on both machines. Use the normal Windows PowerShell window, not PowerShell ISE.
@@ -39,7 +37,7 @@ Open a new PowerShell window after you install .NET. Leave the window of `03-sta
 | `03-start-mcp.ps1` | Starts it on `http://localhost:5055/mcp` |
 | `03-test-mcp.ps1` | Tests it without a model |
 | `mcp.json` | The server entry for LM Studio |
-| `system-prompt.txt` | The system prompt from the post |
+| `system-prompt.txt` | The system prompt to paste into your chat tool |
 
 ## Before you run it
 
@@ -49,3 +47,7 @@ Open a new PowerShell window after you install .NET. Leave the window of `03-sta
 - After that test I added `-AiDatabase` and `-Login` to `02-setup-view.ps1`. This version and `02-rollback.ps1` have only run against a simulated SQL Server so far.
 
 Note: I prepared these scripts with the help of an AI assistant. Please test them in your own lab first and use them at your own risk.
+
+## License
+
+[MIT](LICENSE)
